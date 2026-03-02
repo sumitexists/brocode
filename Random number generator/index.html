@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random number generator</title>
+    <style>
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+        }
+        #btn{
+            border: none;
+            border-radius: 3px;
+            padding: 10px 15px;
+            color: white;
+            cursor: pointer;
+            background-color: rgba(37, 81, 190, 0.91);
+            transition: background-color 0.5s;
+        }
+
+        #btn:hover{
+            background-color: rgba(197, 89, 35, 0.811);
+        }
+    </style>
+</head>
+<body>
+    <h1>Random number generator</h1>
+    <label for="min">Min : </label>
+    <input type="text" id="min"><br><br>
+    <label for="max">Max : </label>
+    <input type="text" id="max"><br><br>
+    <button id="btn">Generate number</button>
+    <h3 id="myH3"></h3>
+    <script src="script.js"></script>
+</body>
+</html>

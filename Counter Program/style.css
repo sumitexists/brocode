@@ -1,0 +1,25 @@
+#count{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: Helvetica;
+}
+
+#buttoncontainer {
+    text-align: center;
+}
+
+.buttons{
+    padding: 10px 15px;
+    margin: 4px;
+    color: white;
+    background-color: rgba(25, 46, 152, 0.929);
+    cursor: pointer;
+    transition: background-color 0.25s;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+.buttons:hover{
+    background-color: rgba(25, 134, 202, 0.951);
+}

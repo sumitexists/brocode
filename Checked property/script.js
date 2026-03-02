@@ -1,0 +1,1 @@
+// used the .checked method to get know the option is wheather selected or not
